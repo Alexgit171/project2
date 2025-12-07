@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Портфолио студента-разработчика</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="../img/logo.png" alt="Логотип портфолио">
+                    <h1>Александр Ладинский</h1>
+                </div>
+                <nav class="nav">
+                    <a href="../index.html">Главная</a>
+                    <a href="projects.html" class="active">Проекты</a>
+                    <a href="diary.html">Дневник</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                <button class="mobile-menu-btn" aria-label="Меню навигации">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Мои проекты</h2>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="html">HTML/CSS</button>
+                <button class="filter-btn" data-filter="js">JavaScript</button>
+                <button class="filter-btn" data-filter="react">React</button>
+            </div>
+        </div>
+
+        <div class="projects-list">
+            <div class="project-item" data-category="html">
+                <div class="project-img">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Личный сайт</h3>
+                    <p class="project-tech">HTML, CSS</p>
+                    <p>Полностью адаптивный сайт с использованием современных технологий верстки. Включает семантическую разметку, CSS Grid, Flexbox и адаптивный дизайн.</p>
+                    <!-- Ссылки "Живая версия" и "Исходный код" убраны -->
+                </div>
+            </div>
+            
+            <div class="project-item" data-category="js">
+                <div class="project-img">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Todo-приложение</h3>
+                    <p class="project-tech">JavaScript</p>
+                    <p>Интерактивное приложение для управления задачами с использованием Local Storage. Реализованы функции добавления, удаления, редактирования и фильтрации задач.</p>
+                    <!-- Ссылки "Живая версия" и "Исходный код" убраны -->
+                </div>
+            </div>
+            
+            <div class="project-item" data-category="react">
+                <div class="project-img">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Интернет-магазин</h3>
+                    <p class="project-tech">React</p>
+                    <p>Прототип интернет-магазина с корзиной товаров, системой фильтрации и поиска. Использованы React Hooks, React Router и Context API для управления состоянием.</p>
+                    <!-- Ссылки "Живая версия" и "Исходный код" убраны -->
+                </div>
+            </div>
+            
+            <div class="project-item" data-category="html">
+                <div class="project-img">
+                    <i class="fas fa-book"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Портфолио</h3>
+                    <p class="project-tech">Bootstrap</p>
+                    <p>Адаптивное портфолио с использованием фреймворка Bootstrap 5. Включает систему сеток, компоненты навигации и модальные окна.</p>
+                    <!-- Ссылки "Живая версия" и "Исходный код" убраны -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Модальное окно - также убраны ссылки -->
+        <div class="modal-overlay" id="projectModal">
+            <div class="modal">
+                <button class="modal-close" aria-label="Закрыть модальное окно">&times;</button>
+                <div class="modal-content">
+                    <h3 id="modalTitle"></h3>
+                    <div class="modal-tech" id="modalTech"></div>
+                    <p id="modalDescription"></p>
+                    <!-- Ссылки убраны из модального окна -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Портфолио студента-разработчика</p>
+            <div class="footer-contacts">
+                <a href="mailto:ladinskiy.a.v@edu.mirea.ru">
+                    <i class="fas fa-envelope"></i> ladinskiy.a.v@edu.mirea.ru
+                </a>
+                <a href="https://github.com/Alexgit171" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> Alexgit171
+                </a>
+                <span><i class="fas fa-map-marker-alt"></i> Москва, Россия</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

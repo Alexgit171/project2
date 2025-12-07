@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный дневник - Портфолио студента-разработчика</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="../img/logo.png" alt="Логотип портфолио">
+                    <h1>Александр Ладинский</h1>
+                </div>
+                <nav class="nav">
+                    <a href="../index.html">Главная</a>
+                    <a href="projects.html">Проекты</a>
+                    <a href="diary.html" class="active">Дневник</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                <button class="mobile-menu-btn" aria-label="Меню навигации">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="diary-container">
+            <section class="diary-section">
+                <h2>Мой учебный прогресс</h2>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">7 дек</div>
+                        <div class="timeline-content">
+                            <h3>Верстка макета сайта</h3>
+                            <p>Завершена верстка адаптивного макета личного сайта</p>
+                        </div>
+                        <div class="timeline-status">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">10 дек</div>
+                        <div class="timeline-content">
+                            <h3>JavaScript основы</h3>
+                            <p>Изучены основы JavaScript: переменные, функции, DOM</p>
+                        </div>
+                        <div class="timeline-status">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-item in-progress">
+                        <div class="timeline-date">11 дек</div>
+                        <div class="timeline-content">
+                            <h3>Работа с формами</h3>
+                            <p>Создание и валидация форм на JavaScript</p>
+                        </div>
+                        <div class="timeline-status">
+                            <i class="fas fa-spinner"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-item in-progress">
+                        <div class="timeline-date">14 дек</div>
+                        <div class="timeline-content">
+                            <h3>Адаптивный дизайн</h3>
+                            <p>Изучение медиа-запросов и адаптивной верстки</p>
+                        </div>
+                        <div class="timeline-status">
+                            <i class="fas fa-spinner"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Кнопка добавления записи теперь здесь, перед курсами -->
+                <div class="add-entry-btn-container">
+                    <button class="btn" id="addEntryBtn">
+                        <i class="fas fa-plus"></i> Добавить запись
+                    </button>
+                </div>
+            </section>
+
+            <!-- Форма добавления записи теперь здесь -->
+            <div class="add-entry-form" id="addEntryForm">
+                <h3>Добавить новую запись</h3>
+                <form id="diaryForm">
+                    <div class="form-group">
+                        <label for="entryDate">Дата</label>
+                        <input type="date" id="entryDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="entryTitle">Название</label>
+                        <input type="text" id="entryTitle" placeholder="Например: Изучение React Hooks" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="entryDescription">Описание</label>
+                        <textarea id="entryDescription" rows="3" placeholder="Опишите, что вы изучили или сделали..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="entryStatus">Статус</label>
+                        <select id="entryStatus" required>
+                            <option value="completed">Завершено</option>
+                            <option value="in-progress">В процессе</option>
+                            <option value="planned">Запланировано</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Добавить запись</button>
+                        <button type="button" class="btn btn-cancel" id="cancelEntryBtn">Отмена</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Блок текущих курсов после кнопки добавления -->
+            <section class="diary-section">
+                <h2>Текущие курсы</h2>
+                <div class="courses-list">
+                    <div class="course">
+                        <div class="course-info">
+                            <span class="course-name">Веб-разработка</span>
+                            <span class="course-percent">80%</span>
+                        </div>
+                        <div class="course-progress-bar">
+                            <div class="course-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="course">
+                        <div class="course-info">
+                            <span class="course-name">JavaScript</span>
+                            <span class="course-percent">70%</span>
+                        </div>
+                        <div class="course-progress-bar">
+                            <div class="course-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="course">
+                        <div class="course-info">
+                            <span class="course-name">React</span>
+                            <span class="course-percent">65%</span>
+                        </div>
+                        <div class="course-progress-bar">
+                            <div class="course-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Портфолио студента-разработчика</p>
+            <div class="footer-contacts">
+                <a href="mailto:ladinskiy.a.v@edu.mirea.ru">
+                    <i class="fas fa-envelope"></i> ladinskiy.a.v@edu.mirea.ru
+                </a>
+                <a href="https://github.com/Alexgit171" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> Alexgit171
+                </a>
+                <span><i class="fas fa-map-marker-alt"></i> Москва, Россия</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

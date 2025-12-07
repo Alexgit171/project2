@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Портфолио студента-разработчика</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="img/logo.png" alt="Логотип портфолио">
+                    <h1>Александр Ладинский</h1>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="active">Главная</a>
+                    <a href="pages/projects.html">Проекты</a>
+                    <a href="pages/diary.html">Дневник</a>
+                    <a href="pages/contacts.html">Контакты</a>
+                </nav>
+                <button class="mobile-menu-btn" aria-label="Меню навигации">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Привет! Я студент группы 3ФБО-14-24</h2>
+                    <p>Увлекаюсь веб-разработкой, изучаю дизайн и кодинг.</p>
+                    <a href="assets/Резюме.pdf" class="btn" download>
+                        <i class="fas fa-download"></i> Скачать резюме
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <img src="img/student-photo.jpg" alt="Фото студента Александра Иванова">
+                </div>
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2 class="section-title">Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span class="skill-name">Bootstrap</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info">
+                        <span class="skill-name">React</span>
+                        <span class="skill-percent">6%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2 class="section-title">Лучшие проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Личный сайт</h3>
+                    <p>Полностью адаптивный сайт с использованием HTML и CSS</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Todo-приложение</h3>
+                    <p>Интерактивное приложение на чистом JavaScript</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Интернет-магазин</h3>
+                    <p>Прототип интернет-магазина на React с корзиной товаров</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Портфолио студента-разработчика</p>
+            <div class="footer-contacts">
+                <a href="mailto:ladinskiy.a.v@edu.mirea.ru">
+                    <i class="fas fa-envelope"></i> ladinskiy.a.v@edu.mirea.ru
+                </a>
+                <a href="https://github.com/Alexgit171" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> Alexgit171
+                </a>
+                <span><i class="fas fa-map-marker-alt"></i> Москва, Россия</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
